@@ -4,7 +4,7 @@
 빌드 도구 없이 HTML/CSS/JS만으로 동작하며, GitHub Pages의 `/wage-unemployment-kit/` 서브패스와 커스텀 도메인 루트(`/`) 어디에 올려도 상대경로로 연결됩니다.
 
 - 기준 URL: `https://asas907595-jpg.github.io/wage-unemployment-kit`
-- 문의: asas907593@gmail.com
+- 문의: asas907595@gmail.com
 - 디자인: 딥 슬레이트 `#0f172a` + 비비드 오렌지 `#ea580c` + 웜 아이보리, 둥근 카드·큰 숫자 인포그래픽, 모바일 우선
 - 광고: Google AdSense `ca-pub-2724184968728867`
 
