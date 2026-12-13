@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>2026 주휴수당 계산기 · 알바 월급 계산 | 시급·주 15시간·개근 반영 | 알바노동랩</title>
+<meta name="description" content="2026년 최저임금 10,320원 기준 주휴수당과 알바 월급을 계산합니다. 주 소정근로시간, 근무일수, 개근 여부를 넣으면 주휴수당·주급·월 예상 급여와 4대보험 공제 참고액이 바로 나옵니다.">
+<link rel="canonical" href="https://asas907595-jpg.github.io/wage-unemployment-kit/calculators/weekly-pay.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="2026 주휴수당·알바 월급 계산기 | 알바노동랩">
+<meta property="og:description" content="주 15시간과 개근 여부만 넣으면 주휴수당·주급·월급이 계산됩니다.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23ea580c'/%3E%3Cpath d='M18 44V20h8v16h8v8z' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="../css/style.css">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2724184968728867" crossorigin="anonymous"></script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "2026 주휴수당·알바 월급 계산기",
+  "url": "https://asas907595-jpg.github.io/wage-unemployment-kit/calculators/weekly-pay.html",
+  "applicationCategory": "FinanceApplication",
+  "operatingSystem": "All",
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "KRW" }
+}
+</script>
+</head>
+<body>
+<a class="skip-link" href="#main">본문으로 바로가기</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="../index.html" aria-label="알바노동랩 홈">
+      <span class="brand-mark" aria-hidden="true">알</span>
+      <span class="brand-text"><strong>알바노동랩</strong><small>2026 노동권리 계산소</small></span>
+    </a>
+    <button class="nav-toggle" id="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">메뉴</button>
+    <nav class="site-nav" id="site-nav" aria-label="주요 메뉴">
+      <a href="../index.html">홈</a>
+      <a href="./index.html" aria-current="page">계산기</a>
+      <a href="../guides/index.html">가이드</a>
+      <a href="../about.html">소개</a>
+      <a href="../contact.html">문의</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+<div class="calc-head">
+  <div class="wrap">
+    <nav class="breadcrumb" aria-label="위치">
+      <a href="../index.html">홈</a><span class="sep">/</span>
+      <a href="./index.html">계산기</a><span class="sep">/</span>
+      <span>주휴수당·알바 월급</span>
+    </nav>
+    <span class="eyebrow">2026 기준</span>
+    <h1>주휴수당 &amp; 알바 월급 계산기</h1>
+    <p class="lead" style="max-width:44em;color:var(--muted);">시급과 주 근무시간, 개근 여부만 넣으면 주휴수당과 주급·월 예상 급여가 계산됩니다. 주 15시간 미만이거나 결근이 있는 주는 주휴수당이 발생하지 않는다는 점도 함께 표시합니다.</p>
+  </div>
+</div>
+
+<div class="wrap">
+<section class="calc-layout">
+  <div class="calc-panel">
+    <h2>근무 조건 입력</h2>
+
+    <div class="field">
+      <label for="w-rate">시급 <span class="hint">2026 최저임금 10,320원</span></label>
+      <div class="input-wrap">
+        <input type="number" id="w-rate" value="10320" min="0" step="10" inputmode="numeric">
+        <span class="unit">원</span>
+      </div>
+      <div class="chip-row">
+        <button class="chip" type="button" data-w="w-rate" data-value="10320">최저시급 10,320원</button>
+        <button class="chip" type="button" data-w="w-rate" data-value="11000">11,000원</button>
+        <button class="chip" type="button" data-w="w-rate" data-value="12000">12,000원</button>
+      </div>
+    </div>
+
+    <div class="field-row">
+      <div class="field">
+        <label for="w-hours">주 소정근로시간</label>
+        <div class="input-wrap">
+          <input type="number" id="w-hours" value="20" min="0" max="68" step="0.5" inputmode="decimal">
+          <span class="unit">시간</span>
+        </div>
+      </div>
+      <div class="field">
+        <label for="w-days">주 근무일수</label>
+        <div class="input-wrap">
+          <input type="number" id="w-days" value="4" min="1" max="7" step="1" inputmode="numeric">
+          <span class="unit">일</span>
+        </div>
+      </div>
+    </div>
+    <div class="chip-row" style="margin-top:-6px;margin-bottom:16px;">
+      <button class="chip" type="button" data-w="w-hours" data-value="15">주 15시간</button>
+      <button class="chip" type="button" data-w="w-hours" data-value="20">주 20시간</button>
+      <button class="chip" type="button" data-w="w-hours" data-value="25">주 25시간</button>
+      <button class="chip" type="button" data-w="w-hours" data-value="30">주 30시간</button>
+      <button class="chip" type="button" data-w="w-hours" data-value="40">주 40시간</button>
+    </div>
+
+    <div class="field">
+      <label for="w-attend">그 주 개근 여부</label>
+      <select id="w-attend">
+        <option value="perfect" selected>개근했어요 (결근 없음)</option>
+        <option value="absence">결근이 있었어요</option>
+      </select>
+    </div>
+
+    <label class="check" for="w-insurance">
+      <input type="checkbox" id="w-insurance">
+      <span>4대보험 근로자 부담을 참고로 반영해 실수령액을 보고 싶어요</span>
+    </label>
+
+    <div class="assume">
+      <strong>계산 기준</strong><br>
+      · 주휴수당 = (주 소정근로시간 ÷ 40) × 8 × 시급, 주 40시간 이상은 8시간 고정<br>
+      · 월 환산은 평균 4.345주(365÷7÷12)를 곱한 추정치<br>
+      · 4대보험은 2026년 요율(국민연금 4.75%, 건강 3.595%, 장기요양 건보료의 13.14%, 고용 0.9%) 기준이며 소득세는 제외
+    </div>
+  </div>
+
+  <aside class="result-panel" aria-live="polite">
+    <h2>계산 결과</h2>
+    <p class="rp-sub">월 예상 급여는 평균 4.345주 환산 기준입니다.</p>
+    <div class="result-main">
+      <div class="rm-label">월 예상 급여(세전)</div>
+      <div class="rm-value" id="r-monthpay">-</div>
+      <div class="rm-note" id="r-note">-</div>
+    </div>
+    <div class="result-list">
+      <div class="result-row"><span class="rl">주 기본급 (근로시간 × 시급)</span><span class="rv" id="r-workpay">-</span></div>
+      <div class="result-row"><span class="rl">주휴시간</span><span class="rv" id="r-holiday-hours">-</span></div>
+      <div class="result-row"><span class="rl">주휴수당</span><span class="rv" id="r-holiday">-</span></div>
+      <div class="result-row total"><span class="rl">주급 합계</span><span class="rv" id="r-weekpay">-</span></div>
+      <div class="result-row sub"><span class="rl">월 근로시간(주휴 포함)</span><span class="rv" id="r-monthhours">-</span></div>
+      <div class="result-row sub"><span class="rl">주휴 포함 실질 시급</span><span class="rv" id="r-effective">-</span></div>
+      <div class="result-row sub"><span class="rl">1일 평균 근무시간</span><span class="rv" id="r-perday">-</span></div>
+      <div class="result-row sub" id="r-deduct-row" hidden><span class="rl">4대보험 근로자 부담(참고)</span><span class="rv" id="r-deduct">-</span></div>
+      <div class="result-row sub" id="r-net-row" hidden><span class="rl">예상 실수령액</span><span class="rv" id="r-net">-</span></div>
+    </div>
+    <div class="result-note" id="r-insure-note"></div>
+    <p hidden id="r-warn"></p>
+    <div style="margin-top:14px;display:flex;gap:8px;flex-wrap:wrap;">
+      <button class="btn btn-ghost btn-sm" type="button" data-print>결과 인쇄</button>
+      <a class="btn btn-ghost btn-sm" href="../guides/minimum-wage-weekly-2026.html">주휴수당 조건 읽기</a>
+    </div>
+  </aside>
+</section>
+</div>
+
+<section class="section" style="padding-top:10px;">
+  <div class="wrap">
+    <div class="article-body">
+      <h2>주휴수당 계산, 이 세 가지만 확인하세요</h2>
+      <p>주휴수당은 근로기준법 제55조가 정한 유급휴일 수당입니다. 알바생이라고 해서 빠지는 것이 아니라, 아래 세 가지 요건을 모두 채우면 사업주는 반드시 지급해야 합니다.</p>
+      <ol>
+        <li><strong>근로기준법상 근로자</strong>일 것 — 정규직·계약직·아르바이트를 가리지 않습니다. 4대보험 가입 여부나 계약서 명칭이 기준이 아닙니다.</li>
+        <li><strong>1주 소정근로시간이 15시간 이상</strong>일 것 — 실제 근무시간이 아니라 근로계약서에 정한 시간이 기준입니다. 매주 달라진다면 평균적인 소정근로시간으로 판단합니다.</li>
+        <li><strong>그 주의 소정근로일을 개근</strong>했을 것 — 지각·조퇴·외출은 개근으로 인정되지만, 결근이 하루라도 있으면 그 주의 주휴수당은 발생하지 않습니다.</li>
+      </ol>
+
+      <div class="callout">
+        <strong>2026년 최저임금은 시간급 10,320원</strong>입니다. 월 209시간(주 40시간 + 유급주휴 8시간) 기준 월 환산액은 2,156,880원입니다. 시급이 최저임금보다 낮다면 주휴수당과 별개로 최저임금법 위반이 됩니다.
+      </div>
+
+      <h3>계산 공식</h3>
+      <div class="example-box">
+        <div class="ex-head">주휴수당 공식</div>
+        <div class="ex-body">
+          <div class="ex-line">주휴시간 = (1주 소정근로시간 ÷ 40) × 8 &nbsp;(최대 8시간)</div>
+          <div class="ex-line">주휴수당 = 주휴시간 × 시급</div>
+          <div class="ex-line">주급 = (주 소정근로시간 × 시급) + 주휴수당</div>
+        </div>
+      </div>
+      <p>예를 들어 시급 10,320원으로 주 20시간 일하고 그 주를 개근했다면, 주휴시간은 (20÷40)×8 = 4시간, 주휴수당은 41,280원입니다. 주급은 206,400원 + 41,280원 = 247,680원이 됩니다. 같은 조건으로 한 달을 일하면 평균 4.345주를 곱해 약 107만 6,000원이 됩니다.</p>
+
+      <div class="table-scroll">
+        <table>
+          <caption>주 소정근로시간별 주휴시간 (시급 10,320원 기준)</caption>
+          <thead>
+            <tr><th>주 근로시간</th><th class="num">주휴시간</th><th class="num">주휴수당</th><th class="num">주급 합계</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>15시간</td><td class="num">3.0시간</td><td class="num">30,960원</td><td class="num">185,760원</td></tr>
+            <tr><td>20시간</td><td class="num">4.0시간</td><td class="num">41,280원</td><td class="num">247,680원</td></tr>
+            <tr><td>25시간</td><td class="num">5.0시간</td><td class="num">51,600원</td><td class="num">309,600원</td></tr>
+            <tr><td>30시간</td><td class="num">6.0시간</td><td class="num">61,920원</td><td class="num">371,520원</td></tr>
+            <tr><td>40시간</td><td class="num">8.0시간</td><td class="num">82,560원</td><td class="num">495,360원</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3>월급으로 환산할 때 주의할 점</h3>
+      <p>월급을 계산할 때 흔히 쓰는 방법은 두 가지입니다. 하나는 <strong>주급 × 4.345주</strong>로 평균을 내는 방식이고, 다른 하나는 <strong>월 소정근로시간 × 시급</strong>으로 계산하는 방식입니다. 후자는 (주 근로시간 + 주휴시간) × 4.345를 월 시간으로 잡습니다. 어느 쪽이든 한 달이 4주나 5주인지에 따라 실제 지급액은 조금씩 달라집니다.</p>
+      <p>월급제 근로계약이라면 계약서에 정한 월급이 주휴수당을 포함한 금액인지, 별도인지 확인해야 합니다. “월 200만 원(주휴 포함)”처럼 총액으로 정했다면 그 안에 주휴수당이 이미 들어 있을 수 있습니다. 이 경우 최저임금에 미달하는지도 함께 따져야 합니다.</p>
+
+      <h3>결근이 있으면 주휴수당은 어떻게 되나요</h3>
+      <p>그 주의 주휴수당만 발생하지 않고, 다음 주에 개근하면 다음 주 주휴수당은 정상적으로 생깁니다. 병가·연차·공휴일처럼 회사가 인정한 휴무는 결근으로 보지 않는 것이 일반적입니다. 다만 사업장 취업규칙이나 단체협약에서 더 유리하게 정하고 있다면 그 기준이 우선합니다.</p>
+
+      <div class="faq">
+        <h2>자주 묻는 질문</h2>
+        <details>
+          <summary>주 15시간 미만인데 주휴수당을 받을 수 있나요?</summary>
+          <div class="faq-body"><p>원칙적으로 받을 수 없습니다. 다만 근로계약서상 주 15시간 미만이어도 실제로 매주 15시간 이상 일하도록 정해졌다면 소정근로시간을 다시 따져야 합니다. 실제 근무시간이 계약과 다르다면 근무 기록을 남겨 두세요.</p></div>
+        </details>
+        <details>
+          <summary>5인 미만 사업장도 주휴수당을 받을 수 있나요?</summary>
+          <div class="faq-body"><p>네. 근로기준법 제55조 제1항(주휴일)은 시행령 별표 1에 따라 상시 4명 이하 사업장에도 적용됩니다. 주 15시간 이상 근무하고 개근했다면 사업장 규모와 관계없이 주휴수당을 받을 수 있습니다. 다만 연차휴가·가산수당·부당해고 구제신청은 5인 미만에 적용되지 않습니다. 자세한 내용은 <a href="../guides/under-5-employees-labor-law.html">5인 미만 사업장 가이드</a>를 참고하세요.</p></div>
+        </details>
+        <details>
+          <summary>주휴수당을 안 주면 어디에 신고하나요?</summary>
+          <div class="faq-body"><p>임금체불로 고용노동부에 진정을 넣을 수 있습니다. 고용노동부 고객상담센터 1350이나 노동포털에서 온라인 진정이 가능합니다. 절차는 <a href="../guides/unpaid-wage-report.html">임금체불 신고 가이드</a>에 정리했습니다.</p></div>
+        </details>
+      </div>
+
+      <div class="disclaimer">이 계산기는 2026년 최저임금과 일반적인 주휴수당 산정 방식을 적용한 참고 도구입니다. 실제 지급액은 근로계약, 취업규칙, 급여 정산 기간에 따라 달라질 수 있으며 법적 판단을 대신하지 않습니다.</div>
+
+      <div class="next-links">
+        <h2>이어서 보면 좋은 글</h2>
+        <div class="grid">
+          <a class="card" href="../guides/minimum-wage-weekly-2026.html"><h3>2026 최저임금과 주휴수당 요건</h3><p>주 15시간·개근 조건과 알바 월급 계산법을 자세히</p></a>
+          <a class="card" href="./overtime.html"><h3>연장·야간·휴일 가산수당 계산기</h3><p>주휴수당 위에 얹히는 1.5배·2배 수당</p></a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <a class="brand" href="../index.html">
+          <span class="brand-mark" aria-hidden="true">알</span>
+          <span class="brand-text"><strong>알바노동랩</strong><small>2026 노동권리 계산소</small></span>
+        </a>
+        <p>알바생과 직장인이 자신의 급여와 권리를 숫자로 확인할 수 있도록 돕는 독립 정보 사이트입니다. 계산 결과는 참고용이며 법적 판단을 대신하지 않습니다.</p>
+      </div>
+      <div>
+        <h3>메뉴</h3>
+        <ul>
+          <li><a href="./index.html">계산기</a></li>
+          <li><a href="../guides/index.html">가이드</a></li>
+          <li><a href="../about.html">사이트 소개</a></li>
+          <li><a href="../contact.html">문의하기</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>정책</h3>
+        <ul>
+          <li><a href="../privacy.html">개인정보처리방침</a></li>
+          <li><a href="../terms.html">이용약관</a></li>
+          <li><a href="mailto:asas907593@gmail.com">asas907593@gmail.com</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© <span id="year">2026</span> 알바노동랩. All rights reserved.</p>
+      <p>본 사이트의 계산 결과와 안내는 일반 정보이며, 개별 사안의 법적 결론은 고용노동부(1350) 또는 공인노무사 상담을 통해 확인하세요.</p>
+    </div>
+  </div>
+</footer>
+
+<script src="../js/core.js"></script>
+<script src="../js/calc-weekly.js"></script>
+<script src="../js/calc-insurance.js"></script>
+<script src="../js/ui-weekly.js"></script>
+<script src="../js/common.js"></script>
+</body>
+</html>

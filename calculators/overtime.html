@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>2026 연장·야간·휴일 가산수당 계산기 (1.5배·2배) | 알바노동랩</title>
+<meta name="description" content="2026년 통상시급 기준 연장근로 1.5배, 야간근로 0.5배 가산, 휴일근로 8시간 이내 1.5배·초과 2배를 자동 계산합니다. 이번 주 가산수당과 월 환산액을 확인하세요.">
+<link rel="canonical" href="https://asas907595-jpg.github.io/wage-unemployment-kit/calculators/overtime.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="2026 연장·야간·휴일 가산수당 계산기 | 알바노동랩">
+<meta property="og:description" content="초과근로 시간을 넣으면 1.5배·2배 가산수당과 주급이 계산됩니다.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23ea580c'/%3E%3Cpath d='M18 44V20h8v16h8v8z' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="../css/style.css">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2724184968728867" crossorigin="anonymous"></script>
+</head>
+<body>
+<a class="skip-link" href="#main">본문으로 바로가기</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="../index.html" aria-label="알바노동랩 홈">
+      <span class="brand-mark" aria-hidden="true">알</span>
+      <span class="brand-text"><strong>알바노동랩</strong><small>2026 노동권리 계산소</small></span>
+    </a>
+    <button class="nav-toggle" id="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">메뉴</button>
+    <nav class="site-nav" id="site-nav" aria-label="주요 메뉴">
+      <a href="../index.html">홈</a>
+      <a href="./index.html" aria-current="page">계산기</a>
+      <a href="../guides/index.html">가이드</a>
+      <a href="../about.html">소개</a>
+      <a href="../contact.html">문의</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+<div class="calc-head">
+  <div class="wrap">
+    <nav class="breadcrumb" aria-label="위치">
+      <a href="../index.html">홈</a><span class="sep">/</span>
+      <a href="./index.html">계산기</a><span class="sep">/</span>
+      <span>연장·야간·휴일 가산수당</span>
+    </nav>
+    <span class="eyebrow">근로기준법 제56조</span>
+    <h1>연장·야간·휴일 가산수당 계산기</h1>
+    <p class="lead" style="max-width:44em;color:var(--muted);">통상시급과 이번 주 초과근로 시간을 넣으면 연장 1.5배, 야간 +0.5배, 휴일 1.5배·2배를 항목별로 계산합니다. 5인 미만 사업장은 가산 규정이 적용되지 않는다는 점도 함께 반영합니다.</p>
+  </div>
+</div>
+
+<div class="wrap">
+<section class="calc-layout">
+  <div class="calc-panel">
+    <h2>이번 주 근로시간 입력</h2>
+
+    <div class="field-row">
+      <div class="field">
+        <label for="o-rate">통상시급</label>
+        <div class="input-wrap">
+          <input type="number" id="o-rate" value="10320" min="0" step="10" inputmode="numeric">
+          <span class="unit">원</span>
+        </div>
+      </div>
+      <div class="field">
+        <label for="o-base">주 소정근로시간</label>
+        <div class="input-wrap">
+          <input type="number" id="o-base" value="40" min="0" max="68" step="1" inputmode="numeric">
+          <span class="unit">시간</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="field">
+      <label for="o-ot">연장근로시간 <span class="hint">1일 8시간·주 40시간 초과</span></label>
+      <div class="input-wrap">
+        <input type="number" id="o-ot" value="6" min="0" max="52" step="0.5" inputmode="decimal">
+        <span class="unit">시간</span>
+      </div>
+    </div>
+
+    <div class="field">
+      <label for="o-night">야간근로시간 <span class="hint">22:00~06:00, +0.5배</span></label>
+      <div class="input-wrap">
+        <input type="number" id="o-night" value="0" min="0" max="52" step="0.5" inputmode="decimal">
+        <span class="unit">시간</span>
+      </div>
+      <p class="small" style="margin:6px 0 0;">야간이 연장과 겹치면 두 가산이 모두 적용됩니다(1.5 + 0.5 = 2배).</p>
+    </div>
+
+    <div class="field-row">
+      <div class="field">
+        <label for="o-hol8">휴일근로 8시간 이내</label>
+        <div class="input-wrap">
+          <input type="number" id="o-hol8" value="0" min="0" max="24" step="0.5" inputmode="decimal">
+          <span class="unit">시간</span>
+        </div>
+      </div>
+      <div class="field">
+        <label for="o-holover">휴일근로 8시간 초과</label>
+        <div class="input-wrap">
+          <input type="number" id="o-holover" value="0" min="0" max="24" step="0.5" inputmode="decimal">
+          <span class="unit">시간</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="field">
+      <label for="o-holn">휴일근로 중 야간시간 <span class="hint">22:00~06:00</span></label>
+      <div class="input-wrap">
+        <input type="number" id="o-holn" value="0" min="0" max="24" step="0.5" inputmode="decimal">
+        <span class="unit">시간</span>
+      </div>
+    </div>
+
+    <div class="field">
+      <label for="o-five">사업장 규모</label>
+      <select id="o-five">
+        <option value="5plus" selected>상시 5인 이상 (가산수당 적용)</option>
+        <option value="under5">상시 5인 미만 (가산수당 미적용)</option>
+      </select>
+    </div>
+
+    <div class="assume">
+      <strong>계산 기준</strong><br>
+      · 연장근로: 통상시급 × 1.5 × 시간<br>
+      · 야간근로: 통상시급 × 0.5 × 시간 (연장·휴일과 중복 가산)<br>
+      · 휴일근로: 8시간 이내 1.5배, 8시간 초과 2배<br>
+      · 월 환산은 평균 4.345주 기준 추정치입니다.
+    </div>
+  </div>
+
+  <aside class="result-panel" aria-live="polite">
+    <h2>이번 주 급여</h2>
+    <p class="rp-sub">소정근로 기본급과 가산수당을 합산했습니다.</p>
+    <div class="result-main">
+      <div class="rm-label">주 지급 합계</div>
+      <div class="rm-value" id="r-total">-</div>
+      <div class="rm-note" id="r-hours">-</div>
+    </div>
+    <div class="result-list">
+      <div class="result-row"><span class="rl">소정근로 기본급</span><span class="rv" id="r-basepay">-</span></div>
+      <div class="result-row"><span class="rl">연장근로수당 (1.5배)</span><span class="rv" id="r-ot">-</span></div>
+      <div class="result-row"><span class="rl">야간근로수당 (+0.5배)</span><span class="rv" id="r-night">-</span></div>
+      <div class="result-row"><span class="rl">휴일근로수당 (1.5·2배)</span><span class="rv" id="r-hol">-</span></div>
+      <div class="result-row"><span class="rl">휴일 야간 가산 (+0.5배)</span><span class="rv" id="r-holn">-</span></div>
+      <div class="result-row total"><span class="rl">월 환산(4.345주)</span><span class="rv" id="r-month">-</span></div>
+      <div class="result-row sub" id="r-premium-row"><span class="rl">가산수당 합계(할증분)</span><span class="rv" id="r-premium">-</span></div>
+      <div class="result-row sub"><span class="rl">실질 시급(가산 포함)</span><span class="rv" id="r-eff">-</span></div>
+    </div>
+    <div class="result-note" id="r-note">-</div>
+    <div style="margin-top:14px;display:flex;gap:8px;flex-wrap:wrap;">
+      <button class="btn btn-ghost btn-sm" type="button" data-print>결과 인쇄</button>
+      <a class="btn btn-ghost btn-sm" href="../guides/under-5-employees-labor-law.html">5인 미만 기준 읽기</a>
+    </div>
+  </aside>
+</section>
+</div>
+
+<section class="section" style="padding-top:10px;">
+  <div class="wrap">
+    <div class="article-body">
+      <h2>가산수당, 배율만 외우면 틀립니다</h2>
+      <p>근로기준법 제56조는 연장근로·야간근로·휴일근로에 대해 통상임금의 50% 이상을 가산해 지급하도록 정합니다. 실무에서는 기본 임금 100%에 가산 50%를 더해 “1.5배”라고 부르지만, 휴일 8시간 초과분은 가산률이 100%라서 2배가 됩니다.</p>
+
+      <div class="table-scroll">
+        <table>
+          <caption>근로 유형별 가산 배율</caption>
+          <thead><tr><th>구분</th><th>기본</th><th>가산</th><th class="num">합계 배율</th></tr></thead>
+          <tbody>
+            <tr><td>연장근로</td><td>100%</td><td>50%</td><td class="num">1.5배</td></tr>
+            <tr><td>야간근로(22~06시)</td><td>100%</td><td>50%</td><td class="num">1.5배</td></tr>
+            <tr><td>휴일근로 8시간 이내</td><td>100%</td><td>50%</td><td class="num">1.5배</td></tr>
+            <tr><td>휴일근로 8시간 초과</td><td>100%</td><td>100%</td><td class="num">2.0배</td></tr>
+            <tr><td>연장 + 야간</td><td>100%</td><td>50% + 50%</td><td class="num">2.0배</td></tr>
+            <tr><td>휴일 + 야간(8시간 이내)</td><td>100%</td><td>50% + 50%</td><td class="num">2.0배</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3>계산 예시</h3>
+      <p>시급 10,320원, 주 40시간 근무자가 주중에 6시간 연장근로를 했다면 연장수당은 10,320 × 6 × 1.5 = 92,880원입니다. 여기에 기본급 412,800원을 더하면 그 주 지급액은 505,680원입니다. 같은 6시간이 야간(22시 이후)에 이뤄졌다면 연장 1.5배와 야간 0.5배가 겹쳐 2배, 즉 123,840원이 됩니다.</p>
+
+      <div class="example-box">
+        <div class="ex-head">휴일 10시간 근무한 경우</div>
+        <div class="ex-body">
+          <p>8시간까지는 1.5배, 나머지 2시간은 2배입니다.</p>
+          <div class="ex-line">8시간 × 10,320원 × 1.5 = 123,840원</div>
+          <div class="ex-line">2시간 × 10,320원 × 2.0 = 41,280원</div>
+          <div class="ex-line">휴일근로수당 합계 = 165,120원</div>
+          <p class="small" style="margin-bottom:0;">휴일이 겹친 공휴일·근로자의 날에도 같은 방식이 적용됩니다.</p>
+        </div>
+      </div>
+
+      <h3>5인 미만 사업장은 다릅니다</h3>
+      <p>상시 5인 미만 사업장에는 근로기준법 제56조가 적용되지 않아 연장·야간·휴일 가산수당을 지급할 의무가 없습니다. 실제 근로시간에 시급을 곱한 금액만 지급하면 됩니다. 다만 최저임금, 퇴직금, 해고예고, 주휴수당 등 다른 규정의 적용 여부는 항목별로 다르므로 <a href="../guides/under-5-employees-labor-law.html">5인 미만 가이드</a>에서 확인하세요.</p>
+
+      <h3>통상시급이란 무엇인가요</h3>
+      <p>가산수당의 기준이 되는 통상시급은 기본급과 고정수당을 월 소정근로시간으로 나눈 값입니다. 실제 받은 시급이 최저임금 수준이더라도, 고정 수당이 많다면 통상시급이 더 높을 수 있습니다. 반대로 식대·교통비처럼 실비 성격의 비과세 수당은 통상임금에서 빠지는 경우가 많습니다.</p>
+
+      <div class="callout warn">
+        <strong>주 12시간 초과 연장은 위법입니다.</strong> 5인 이상 사업장에서 연장근로는 1주 12시간을 넘을 수 없습니다. 계산기에서 연장시간이 12시간을 넘으면 근로기준법 위반 소지가 있으니 근무 기록을 남겨 두세요.
+      </div>
+
+      <div class="faq">
+        <h2>자주 묻는 질문</h2>
+        <details>
+          <summary>야간근로와 연장근로가 겹치면 정말 2배인가요?</summary>
+          <div class="faq-body"><p>네. 연장근로 가산 50%와 야간근로 가산 50%가 각각 적용되어 통상임금의 200%가 됩니다. 판례와 행정해석이 모두 중복 가산을 인정합니다.</p></div>
+        </details>
+        <details>
+          <summary>휴일근로에 주휴수당도 함께 주나요?</summary>
+          <div class="faq-body"><p>주휴수당은 그 주의 소정근로일을 개근한 대가로 별도 발생합니다. 휴일근로수당과 주휴수당은 성격이 달라, 요건을 충족하면 둘 다 지급됩니다.</p></div>
+        </details>
+        <details>
+          <summary>포괄임금제면 가산수당을 못 받나요?</summary>
+          <div class="faq-body"><p>포괄임금제라도 실제 근로시간이 계약에 정한 범위를 넘으면 차액을 청구할 수 있습니다. 특히 근로시간 산정이 어려운 업종이 아니라면 포괄임금 약정 자체가 무효로 판단될 수 있습니다.</p></div>
+        </details>
+      </div>
+
+      <div class="disclaimer">이 계산기는 근로기준법 제56조의 일반 원칙을 적용한 참고 도구입니다. 실제 지급액은 통상임금 산정 범위, 취업규칙, 단체협약에 따라 달라질 수 있습니다.</div>
+
+      <div class="next-links">
+        <h2>이어서 보면 좋은 글</h2>
+        <div class="grid">
+          <a class="card" href="../guides/under-5-employees-labor-law.html"><h3>5인 미만 사업장 근로기준법</h3><p>가산수당·연차·부당해고 적용 차이</p></a>
+          <a class="card" href="./weekly-pay.html"><h3>주휴수당 계산기</h3><p>가산수당과 함께 받아야 할 주휴수당</p></a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <a class="brand" href="../index.html">
+          <span class="brand-mark" aria-hidden="true">알</span>
+          <span class="brand-text"><strong>알바노동랩</strong><small>2026 노동권리 계산소</small></span>
+        </a>
+        <p>알바생과 직장인이 자신의 급여와 권리를 숫자로 확인할 수 있도록 돕는 독립 정보 사이트입니다. 계산 결과는 참고용이며 법적 판단을 대신하지 않습니다.</p>
+      </div>
+      <div>
+        <h3>메뉴</h3>
+        <ul>
+          <li><a href="./index.html">계산기</a></li>
+          <li><a href="../guides/index.html">가이드</a></li>
+          <li><a href="../about.html">사이트 소개</a></li>
+          <li><a href="../contact.html">문의하기</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>정책</h3>
+        <ul>
+          <li><a href="../privacy.html">개인정보처리방침</a></li>
+          <li><a href="../terms.html">이용약관</a></li>
+          <li><a href="mailto:asas907593@gmail.com">asas907593@gmail.com</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© <span id="year">2026</span> 알바노동랩. All rights reserved.</p>
+      <p>본 사이트의 계산 결과와 안내는 일반 정보이며, 개별 사안의 법적 결론은 고용노동부(1350) 또는 공인노무사 상담을 통해 확인하세요.</p>
+    </div>
+  </div>
+</footer>
+
+<script src="../js/core.js"></script>
+<script src="../js/calc-overtime.js"></script>
+<script src="../js/ui-overtime.js"></script>
+<script src="../js/common.js"></script>
+</body>
+</html>
